@@ -34,5 +34,5 @@ To update the blueprint:
 
 ## To test the blueprint zip file
 
-1. Copy the local path to your blueprint zip file. (On macOS, select the file in the Finder and press Command+C to copy the path to your clipboard.)
+1. Copy the local path to your blueprint zip file. (On macOS, select the file in the Finder and press <kbd>⌘</kbd><kbd>C</kbd> to copy the path to your clipboard.)
 2. In WP-CLI, run `wp acm blueprint import [path you copied in step 1]`
