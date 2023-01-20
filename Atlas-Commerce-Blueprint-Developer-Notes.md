@@ -12,7 +12,7 @@ To update the blueprint:
 
 1. Create a fresh site in [Local](https://localwp.com/releases/) or your favourite dev environment.
 2. Choose “Open Site Shell” to open a terminal and run WP CLI commands.
-3. `wp plugin install --activate atlas-content-modeler faustwp https://wp-product-info.wpesvc.net/v1/plugins/atlas-commerce-blocks?download https://wp-product-info.wpesvc.net/v1/plugins/atlas-commerce-connector-bigcommerce?download`
+3. `wp plugin install --activate atlas-content-modeler faustwp "https://wp-product-info.wpesvc.net/v1/plugins/atlas-commerce-blocks?download" "https://wp-product-info.wpesvc.net/v1/plugins/atlas-commerce-connector-bigcommerce?download"`
 4. `wp acm reset --yes --all` to clear default posts and pages.
 5. `wp acm blueprint import https://github.com/wpengine/atlas-commerce-blueprint/raw/main/acm-blueprint.zip` to import the current commerce blueprint directly from the main branch here.
 6. Make any changes to your WordPress site manually.
