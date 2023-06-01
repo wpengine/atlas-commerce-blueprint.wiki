@@ -27,7 +27,7 @@ To update the blueprint:
 6. Make any changes to your WordPress site manually.
 7. Make the new template:
     ```
-    wp acm blueprint export --open --min-wp=5.9.2 --min-acm=0.15.0 --wp-options=category_base,permalink_structure,nav_menu_options,theme_mods_twentytwentythree,current_theme,stylesheet,template,page_on_front,show_on_front --post-types=nav_menu_item,page,storesetting,banner
+    wp acm blueprint export --open --min-wp=5.9.2 --min-acm=0.15.0 --wp-options=category_base,permalink_structure,nav_menu_options,theme_mods_twentytwentytwo,current_theme,stylesheet,template,page_on_front,show_on_front --post-types=nav_menu_item,page,storesetting,banner
     ```
 8. Replace the `acm-blueprint.zip` file in this repo with the one that opens in the Finder window.
 9. Commit your changes.
